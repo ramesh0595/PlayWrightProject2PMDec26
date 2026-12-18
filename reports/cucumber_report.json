@@ -1,0 +1,243 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "to-validate-the-login-functionallity-of-the-facebook-application;login-invalid-to-validate-the-login-functionallity-with-invalid-credentails",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Login Invalid-To validate the login functionallity with Invalid Credentails",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2684214000
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 932800
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "The user should be in facebook page",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:30"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1000875599
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "The user has to fill the username \"ramesh@gmail.com\" and password \"123456789\"",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:11"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 144218600
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "The user has to click the login button",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:20"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4250700
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "The user should be navigate to Invalid page",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:24"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 42651899
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login",
+            "line": 1
+          },
+          {
+            "name": "@E2E",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 7
+          },
+          {
+            "name": "@regression",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "to-validate-the-login-functionallity-of-the-facebook-application",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "To validate the login functionallity of the facebook application",
+    "tags": [
+      {
+        "name": "@login",
+        "line": 1
+      },
+      {
+        "name": "@E2E",
+        "line": 1
+      }
+    ],
+    "uri": "tests\\Features\\login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "to-validate-the-registration-functionallity-of-the-facebook-application;register-invalid-to-validate-the-registration-functionallity",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Register Invalid-To validate the registration functionallity",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3324210099
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 464500
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "The user should be in facebook page",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:30"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1354253300
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "The user has to click the create new account button",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:34"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 702242399
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "The user has to fill firstName,LastName and other details",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:39"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 144103900
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "The user has to click the submit button",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:47"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 851899
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "The user should be get successfully registered message",
+            "match": {
+              "location": "tests\\Stepdefinition\\LoginSteps.js:51"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 32603900
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@register",
+            "line": 1
+          },
+          {
+            "name": "@E2E",
+            "line": 1
+          },
+          {
+            "name": "@regression",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "to-validate-the-registration-functionallity-of-the-facebook-application",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "To validate the registration functionallity of the facebook application",
+    "tags": [
+      {
+        "name": "@register",
+        "line": 1
+      },
+      {
+        "name": "@E2E",
+        "line": 1
+      }
+    ],
+    "uri": "tests\\Features\\register.feature"
+  }
+]

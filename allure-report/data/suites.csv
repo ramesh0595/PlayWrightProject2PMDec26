@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9138","Register Valid-To validate the registration functionallity","","2026-12-07","passed","2026-12-07","","","",""
+"","8060","Register Invalid-To validate the registration functionallity","","2026-12-07","passed","2026-12-07","","","",""
+"","7145","Login Valid-To validate the login functionallity with valid Credentails","","2026-12-07","passed","2026-12-07","","","",""
+"","6806","Login Invalid-To validate the login functionallity with Invalid Credentails","","2026-12-07","passed","2026-12-07","","","",""

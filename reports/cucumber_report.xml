@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<testsuite name="Cucumber" time="9.546" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-09T09:21:21.442Z">
+  <testcase classname="To validate the login functionallity of the facebook application" name="Login Invalid-To validate the login functionallity with Invalid Credentails" time="3.893">
+    <system-out><![CDATA[Given The user should be in facebook page...................................passed
+When The user has to fill the username "ramesh@gmail.com" and password "123456789"..passed
+And The user has to click the login button..................................passed
+Then The user should be navigate to Invalid page............................passed]]></system-out>
+  </testcase>
+  <testcase classname="To validate the registration functionallity of the facebook application" name="Register Invalid-To validate the registration functionallity" time="5.57">
+    <system-out><![CDATA[Given The user should be in facebook page...................................passed
+When The user has to click the create new account button....................passed
+And The user has to fill firstName,LastName and other details...............passed
+And The user has to click the submit button.................................passed
+Then The user should be get successfully registered message.................passed]]></system-out>
+  </testcase>
+</testsuite>

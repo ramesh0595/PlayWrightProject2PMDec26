@@ -1,0 +1,25 @@
+{
+  "name": "cucumberplaywright2pmnov26",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --format rerun:@rerun.txt",
+    "rerun":"cucumber-js --config rerun.js @rerun.txt",
+    "test:retry":"npm run test || npm run rerun"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "allure-commandline": "^2.46.2",
+    "allure-cucumberjs": "^3.16.0",
+    "allure-js-commons": "^3.16.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "cucumber-html-reporter": "^7.2.1"
+  }
+}
