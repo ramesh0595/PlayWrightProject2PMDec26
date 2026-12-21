@@ -13,6 +13,17 @@ Before(async function () {
 After(async function (Scenario) {
   console.log("----After Hook Executed----");
   
+  
+   await this.page.screenshot({path:"tests/ScreenShots/image.png"})
+  await this.page.screenshot({ path: `tests/ScreenShots/${Date.now()}.png` });
+
+  //get screenshot all passed and failed scenarios
+   const scenarioName=Scenario.pickle.name.trim().replace(/[^a-zA-Z0-9]/g,"_")
+   const filePath=`tests/ScreenShots/${scenarioName}.png`
+
+   const screenshot=await this.page.screenshot({path:filePath,fullPage:true})
+   await this.attach(screenshot,'image/png')
+
   //get screenshot All Failed scenarios only
   if (Scenario.result.status === Status.FAILED) {
     const scenarioName = Scenario.pickle.name
@@ -28,15 +39,6 @@ After(async function (Scenario) {
   }
   await utils.pageClose(this.page);
 
-   await this.page.screenshot({path:"tests/ScreenShots/image.png"})
-  await this.page.screenshot({ path: `tests/ScreenShots/${Date.now()}.png` });
-
-  //get screenshot all passed and failed scenarios
-   const scenarioName=Scenario.pickle.name.trim().replace(/[^a-zA-Z0-9]/g,"_")
-   const filePath=`tests/ScreenShots/${scenarioName}.png`
-
-   const screenshot=await this.page.screenshot({path:filePath,fullPage:true})
-   await this.attach(screenshot,'image/png')
 
 });
 
